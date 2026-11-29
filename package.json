@@ -1,0 +1,15 @@
+{
+  "name": "vyapaarvaani",
+  "version": "1.0.0",
+  "description": "Voice-only trilingual business assistant for Indian small shopkeepers (Telugu / Hindi / English)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev":   "node --watch server.js"
+  },
+  "keywords": ["voice", "telugu", "hindi", "shopkeeper", "kirana", "business"],
+  "license": "MIT"
+}
